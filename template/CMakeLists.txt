@@ -8,6 +8,9 @@ include(FetchContent)
 FetchContent_Declare(
         clegmed
         URL https://github.com/jexxa-projects/CLegMed/archive/refs/tags/v0.1.8.tar.gz
+        # in case of using a specific main-version uncomment 2 lines below and out-comment URL statement above
+        #GIT_REPOSITORY https://github.com/jexxa-projects/CLegMed
+        #GIT_TAG main
 )
 FetchContent_MakeAvailable(clegmed)
 
