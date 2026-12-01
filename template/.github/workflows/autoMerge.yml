@@ -20,5 +20,5 @@ jobs:
         {% endraw %}
         uses: ridedott/merge-me-action@v2
         with:
-          GITHUB_TOKEN: {{ '${{ secrets.MERGE_ME_SECRET }}' }}
+          GITHUB_TOKEN: {{ '${{ secrets.GITHUB_TOKEN }}' }}
           PRESET: DEPENDABOT_MINOR
